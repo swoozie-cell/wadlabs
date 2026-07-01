@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html >
+<head>
+    <meta charset="UTF-8">
+
+    <title>Html Forms 101</title>
+<link rel="stylesheet" href="css/style.css">
+   
+</head>
+<body>
+    <form>
+    <section id="Simple Form">
+        <h2>Simple Form</h2>
+        <label for="username">Username:</label>
+        <input type="text" name="username">
+
+        <label for="password">Password:</label>
+        <textarea name="opinion">
+
+
+        </textarea>
+        <input type="submit" value="Submit form">
+    </form>
+    </section>
+<section id="Registration">
+    <h2>Registration Form</h2>
+    <form id="reg-form" name="reg-form" method="get " action="post.php">
+        
+    <div class="form-group">
+        <label id="fname">first name</label>
+        <input type="text " name="fname" id="fname">
+     
+    </div>
+    <div class="form-group">
+        <label id="lname">last name</label>
+        <input type="text" name="lname " id="lname">
+
+    </div>
+     <div class="form-group">
+        <label id="email">email</label>
+        <input type="email" name="email " id="email">
+         
+    </div>
+    <div class="form-group">
+        <label id="national id ">national id</label>
+        <input type="number" name="national id " id="national id">
+         
+    </div>
+     <div class="form-group">
+        <label id="Gender ">Gender</label>
+        <input type="radio" name="gender"  value="0">male<br>
+        <input type="radio"name="gender"  value="1">Female<br>
+         
+    </div>
+    <div class="form-group">
+        <label id="age ">age</label>
+        <input type="radio" name="age"  value="0">under 18<br>
+        <input type="radio"name="age"  value="1">18 and above<br>
+         
+    </div>
+    <div class="form-group">
+        <label id="PT ">Participant  Type</label>
+        <input type="radio" name="Participant type"  value="0">racer<br>
+        <input type="radio"name="Participant type"  value="1">Spectartor<br>
+         
+    </div>
+    <div class="form-group">
+        <label id="snacks ">snacks</label>
+        <input type="checkbox" name="snacks[]"  value="0">watermelon<br>
+        <input type="checkbox"name="snacks[]"  value="1">Banana<br>
+         
+    </div>
+    <div class="form-group">
+        <label id="university">University</label>
+        <select name="university" id="university">
+            <option value="strathmore">Strathmore University</option>
+            <option value="jkuat">JKUAT</option>
+            <option value="usiu">USIU</option>
+            
+        </select>
+
+
+    </div>
+    <div class="form-group">
+        <input type="submit" name= ""value="submit">
+         <input type="reset" name="reset" value="clear">
+    </div>
+    </form>
+
+</section>
+    
+
+</body>
+</html>
